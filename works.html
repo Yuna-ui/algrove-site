@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>施工実績 | 株式会社アルグローブ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin:0; background:#000; color:#fff;
+      font-family:'Noto Sans JP', sans-serif; line-height:1.7;
+    }
+    a { color:inherit; text-decoration:none; }
+
+    header {
+      display:flex; justify-content:space-between; align-items:center;
+      padding:20px 60px; background:#000; border-bottom:1px solid #222;
+    }
+    header img { height:50px; }
+    nav ul { display:flex; gap:40px; list-style:none; }
+    nav li a:hover { color:#0074c2; }
+
+    .hero {
+      height:40vh;
+      background:url('https://images.unsplash.com/photo-1500204757481-4ccbbc0a0b7b?auto=format&fit=crop&w=1920&q=80')
+        center/cover no-repeat;
+      display:flex; align-items:center; justify-content:center;
+      position:relative;
+    }
+    .hero::before{
+      content:""; inset:0; position:absolute;
+      background:rgba(0,0,0,0.55);
+    }
+    .hero h1{
+      position:relative; z-index:1;
+      font-size:2.6rem; font-weight:700;
+    }
+
+    .container{
+      max-width:1100px; margin:80px auto; padding:0 20px;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:20px;
+    }
+    .project{
+      height:200px;
+      border-radius:10px;
+      background-size:cover;
+      background-position:center;
+      position:relative;
+      overflow:hidden;
+    }
+    .project::after{
+      content:"";
+      position:absolute; inset:0;
+      background:rgba(0,0,0,0.35);
+      transition:.3s;
+    }
+    .project:hover::after{
+      background:rgba(0,0,0,0.1);
+    }
+
+    footer{
+      text-align:center; padding:40px;
+      color:#888; border-top:1px solid #222;
+      margin-top:80px; font-size:14px;
+    }
+
+    @media(max-width:900px){
+      .gallery{ grid-template-columns:repeat(2,1fr); }
+    }
+    @media(max-width:640px){
+      .gallery{ grid-template-columns:1fr; }
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="images/ALGROVE_logo1.jpg" alt="ALGROOVE">
+  <nav>
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="about.html">会社概要</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>施工実績</h1>
+</section>
+
+<div class="container">
+
+  <div class="gallery">
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1505735456851-6b40c4d0f14a?auto=format&fit=crop&w=800&q=80')"></div>
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80')"></div>
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=800&q=80')"></div>
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1497435334941-8c899ee9e8cd?auto=format&fit=crop&w=800&q=80')"></div>
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80')"></div>
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=80')"></div>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 ALGROVE Inc. All Rights Reserved.
+</footer>
+
+</body>
+</html>
+

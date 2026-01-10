@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>事業内容 | 株式会社アルグローブ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0; background: #000; color:#fff;
+      font-family: 'Noto Sans JP', sans-serif; line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* Header */
+    header {
+      display:flex; justify-content:space-between; align-items:center;
+      padding:20px 60px; background:#000; border-bottom:1px solid #222;
+    }
+    header img { height:50px; }
+    nav ul { display:flex; list-style:none; gap:40px; }
+    nav li a:hover { color:#0074c2; }
+
+    /* Hero */
+    .hero {
+      height:40vh;
+      background:url('https://images.unsplash.com/photo-1500204757481-4ccbbc0a0b7b?auto=format&fit=crop&w=1920&q=80') 
+        center/cover no-repeat;
+      position:relative; display:flex; align-items:center; justify-content:center;
+    }
+    .hero::before {
+      content:""; inset:0; position:absolute;
+      background:rgba(0,0,0,.55);
+    }
+    .hero h1 {
+      position:relative; z-index:1; font-size:2.6rem; font-weight:700;
+    }
+
+    /* Content */
+    .container {
+      max-width:1000px; margin:80px auto; padding:0 20px;
+    }
+    .card {
+      border:1px solid rgba(255,255,255,0.1);
+      background:rgba(255,255,255,0.03);
+      padding:40px; border-radius:10px; margin-bottom:40px;
+    }
+    .card h2 { font-size:1.8rem; margin-bottom:20px; color:#0074c2; }
+
+    footer {
+      text-align:center; padding:40px; color:#888;
+      border-top:1px solid #222; margin-top:80px; font-size:14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="images/ALGROVE_logo1.jpg" alt="ALGROーブ">
+  <nav>
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="about.html">会社概要</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>事業内容</h1>
+</section>
+
+<div class="container">
+
+  <div class="card">
+    <h2>電気設備設計</h2>
+    <p>建築物・各種施設の電気設備の設計を行います。現場調査から仕様決定、最適化まで一貫したサポートを提供します。</p>
+  </div>
+
+  <div class="card">
+    <h2>電気工事・施工</h2>
+    <p>安全性と品質を最優先に、各種電気工事を実施。住宅・オフィス・工場など多様な現場に対応し、確実な施工を行います。</p>
+  </div>
+
+  <div class="card">
+    <h2>省エネ・再エネコンサルティング</h2>
+    <p>太陽光・蓄電池・省エネ機器など、次世代エネルギー活用の提案・導入支援を行います。補助金申請にも対応しています。</p>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 ALGROVE Inc. All Rights Reserved.
+</footer>
+
+</body>
+</html>
+

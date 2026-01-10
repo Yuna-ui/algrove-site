@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>企業理念 | 株式会社アルグローブ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    body{margin:0;background:#000;color:#fff;font-family:'Noto Sans JP',sans-serif;line-height:1.7}
+    a{text-decoration:none;color:inherit}
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 60px;background:#000;border-bottom:1px solid #222}
+    header img{height:50px}
+    nav ul{display:flex;gap:40px;list-style:none}
+    nav a:hover{color:#0074c2}
+    .hero{height:40vh;background:url('https://images.unsplash.com/photo-1500204757481-4ccbbc0a0b7b?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;position:relative;display:flex;align-items:center;justify-content:center}
+    .hero::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
+    .hero h1{position:relative;z-index:1;font-size:2.6rem;font-weight:700}
+    .container{max-width:900px;margin:80px auto;padding:0 20px}
+    .card{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);padding:40px;border-radius:10px}
+    h2{font-size:1.8rem;margin:0 0 20px;color:#0074c2}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+    .pill{border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:18px;background:rgba(255,255,255,.02)}
+    footer{text-align:center;padding:40px;color:#888;border-top:1px solid #222;margin-top:80px;font-size:14px}
+    @media(max-width:900px){.values{grid-template-columns:1fr 1fr}}
+    @media(max-width:640px){.values{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header>
+  <img src="images/ALGROVE_logo1.jpg" alt="株式会社アルグローブ">
+  <nav>
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="about.html">会社概要</a></li>
+      <li><a href="services.html">事業内容</a></li>
+      <li><a href="works.html">実績</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero"><h1>企業理念</h1></section>
+
+<div class="container">
+  <div class="card">
+    <h2>ビジョン</h2>
+    <p>電気を「もっと自由に、もっと美しく」。人や街、自然環境が調和するエネルギー社会を、技術と創意で実現します。</p>
+  </div>
+
+  <div class="card" style="margin-top:24px">
+    <h2>ミッション</h2>
+    <p>現場に根ざした確かな施工と、持続可能性を見据えた設計・提案で、お客様に最適な価値を届け続けます。</p>
+  </div>
+
+  <div class="card" style="margin-top:24px">
+    <h2>バリュー（行動指針）</h2>
+    <div class="values">
+      <div class="pill"><strong>安全第一</strong><br>安全・品質の徹底は最優先。</div>
+      <div class="pill"><strong>誠実</strong><br>透明性の高い説明と確かな結果。</div>
+      <div class="pill"><strong>現場力</strong><br>状況変化に強い柔軟な対応力。</div>
+      <div class="pill"><strong>省エネ志向</strong><br>環境負荷の最小化を常に意識。</div>
+      <div class="pill"><strong>共創</strong><br>お客様・地域と共に価値を創る。</div>
+      <div class="pill"><strong>学び続ける</strong><br>技術のアップデートを止めない。</div>
+    </div>
+  </div>
+</div>
+
+<footer>© 2025 ALGROVE Inc. All Rights Reserved.</footer>
+</body>
+</html>

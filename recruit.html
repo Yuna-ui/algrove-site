@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>採用情報 | 株式会社アルグローブ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    body{margin:0;background:#000;color:#fff;font-family:'Noto Sans JP',sans-serif;line-height:1.7}
+    a{text-decoration:none;color:inherit}
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 60px;background:#000;border-bottom:1px solid #222}
+    header img{height:50px}
+    nav ul{display:flex;gap:40px;list-style:none}
+    nav a:hover{color:#0074c2}
+    .hero{height:40vh;background:url('https://images.unsplash.com/photo-1500204757481-4ccbbc0a0b7b?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;position:relative;display:flex;align-items:center;justify-content:center}
+    .hero::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
+    .hero h1{position:relative;z-index:1;font-size:2.6rem;font-weight:700}
+    .container{max-width:1000px;margin:80px auto;padding:0 20px}
+    .card{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);padding:30px;border-radius:10px;margin-bottom:24px}
+    h2{font-size:1.8rem;margin:0 0 16px;color:#0074c2}
+    .job{display:grid;grid-template-columns:2fr 1fr;gap:20px;align-items:center}
+    .btn{display:inline-block;padding:10px 18px;border:1px solid #0074c2;border-radius:8px;color:#0074c2}
+    .btn:hover{background:#0074c2;color:#fff}
+    ul{margin:8px 0 0 18px}
+    footer{text-align:center;padding:40px;color:#888;border-top:1px solid #222;margin-top:80px;font-size:14px}
+    @media(max-width:800px){.job{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header>
+  <img src="images/ALGROVE_logo1.jpg" alt="株式会社アルグローブ">
+  <nav>
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="about.html">会社概要</a></li>
+      <li><a href="services.html">事業内容</a></li>
+      <li><a href="works.html">実績</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero"><h1>採用情報</h1></section>
+
+<div class="container">
+  <div class="card">
+    <h2>募集職種</h2>
+
+    <div class="card job">
+      <div>
+        <strong>電気工事技術者（経験者優遇）</strong>
+        <ul>
+          <li>業務内容：電気設備工事・保守・現場管理</li>
+          <li>必須：第二種電気工事士以上、普通自動車免許</li>
+          <li>歓迎：施工管理経験、CAD操作</li>
+        </ul>
+      </div>
+      <div style="text-align:right"><a class="btn" href="contact.html">応募・問い合わせ</a></div>
+    </div>
+
+    <div class="card job">
+      <div>
+        <strong>省エネ・再エネコンサルタント</strong>
+        <ul>
+          <li>業務内容：省エネ診断、最適化提案、補助金申請支援</li>
+          <li>必須：基本的な電気知識、提案書作成スキル</li>
+          <li>歓迎：エネルギーマネジメントの実務経験</li>
+        </ul>
+      </div>
+      <div style="text-align:right"><a class="btn" href="contact.html">応募・問い合わせ</a></div>
+    </div>
+
+  </div>
+
+  <div class="card">
+    <h2>勤務条件</h2>
+    <ul>
+      <li>雇用形態：正社員 / 契約社員（応相談）</li>
+      <li>勤務地：神奈川県内（現場により変動）</li>
+      <li>勤務時間：8:30〜17:30（現場により変動）</li>
+      <li>休日・休暇：土日祝、年末年始、夏季、他（会社カレンダー）</li>
+      <li>福利厚生：各種保険、資格取得支援、交通費支給</li>
+    </ul>
+  </div>
+</div>
+
+<footer>© 2025 ALGROVE Inc. All Rights Reserved.</footer>
+</body>
+</html>

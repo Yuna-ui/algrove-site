@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ | 株式会社アルグローブ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+ /* === Reset / Base === */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Noto Sans JP', sans-serif;
+  background: #000;
+  color: #fff;
+  line-height: 1.7;
+}
+a { color: inherit; text-decoration: none; }
+
+/* === 共通ヘッダー（横スクロール対応） === */
+header {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 32px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+  border-bottom: 1px solid #222;
+}
+
+header img { height: 50px; }
+
+/* ★最終手段：ナビを横スクロール可能にする */
+nav {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ULが内容幅になる＆折り返さない */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+
+  flex-wrap: nowrap;
+  width: max-content;
+}
+
+/* 文字が改行されないように */
+nav li a {
+  position: relative;
+  font-weight: 500;
+  color: #fff;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+nav li a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px; left: 0;
+  width: 0%; height: 2px;
+  background: #0074c2;
+  transition: width 0.3s;
+}
+nav li a:hover::after { width: 100%; }
+
+/* === Hero === */
+.hero {
+  height: 40vh;
+  background: url("images/hero-pole.jpg") center/cover no-repeat;
+  margin-top: 90px; /* fixed header の分 */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+.hero h1 {
+  position: relative;
+  z-index: 1;
+  font-size: 2.6rem;
+  font-weight: 700;
+}
+
+/* === Form Area === */
+.container {
+  max-width: 700px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+form {
+  background: rgba(255,255,255,0.03);
+  padding: 40px;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 10px;
+}
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #ccc;
+  font-weight: 500;
+}
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  background: #111;
+  border: 1px solid #333;
+  color: #fff;
+  border-radius: 6px;
+}
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #0074c2;
+  color: #fff;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover { background: #0094ff; }
+
+footer {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+  border-top: 1px solid #222;
+  margin-top: 80px;
+  font-size: 14px;
+}
+
+/* === Responsive（おまけ：小さめ画面で余白と間隔をさらに詰める） === */
+@media (max-width: 768px) {
+  header { padding: 12px 16px; }
+  header img { height: 44px; }
+  nav ul { gap: 18px; }
+  nav li a { font-size: 0.9rem; }
+}
+  </style>
+</head>
+<body>
+
+<!-- ▼ 共通ヘッダー ▼ -->
+<header>
+  <img src="images/ALGROVE_logo1.jpg" alt="株式会社アルグローブ">
+  <nav>
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="services.html">事業内容</a></li>
+      <li><a href="about.html">会社概要</a></li>
+      <li><a href="works.html">実績</a></li>
+      <li><a href="philosophy.html">企業理念</a></li>
+      <li><a href="recruit.html">採用情報</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+  </nav>
+</header>
+<!-- ▲ 共通ヘッダー ▲ -->
+
+<section class="hero">
+  <h1>お問い合わせ</h1>
+</section>
+
+<div class="container">
+  <form action="https://formspree.io/f/your-form-id" method="POST">
+    <label>お名前</label>
+    <input type="text" name="name" required>
+
+    <label>メールアドレス</label>
+    <input type="email" name="email" required>
+
+    <label>お問い合わせ内容</label>
+    <textarea name="message" rows="6" required></textarea>
+
+    <button type="submit">送信する</button>
+  </form>
+</div>
+
+<footer>
+  © 2025 ALGROVE Inc. All Rights Reserved.
+</footer>
+
+</body>
+</html>

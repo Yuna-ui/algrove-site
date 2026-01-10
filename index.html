@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>株式会社アルグローブ | ALGROVE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* === Reset === */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background-color: #000;
+      color: #fff;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* === Header 共通 === */
+    header {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(6px);
+      z-index: 1000;
+    }
+    header img {
+      height: 50px;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 40px;
+    }
+    nav li a {
+      position: relative;
+      font-weight: 500;
+      color: #fff;
+    }
+    nav li a::after {
+      content: "";
+      position: absolute;
+      bottom: -5px; left: 0;
+      width: 0%; height: 2px;
+      background: #0074c2;
+      transition: width 0.3s;
+    }
+    nav li a:hover::after {
+      width: 100%;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 15px 30px;
+      }
+      nav ul {
+        gap: 20px;
+      }
+    }
+
+    /* === Hero Section === */
+    .hero {
+      height: 100vh;
+      background: url("images/hero-wind.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.55);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      animation: fadeIn 2s ease;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* === Section === */
+    section {
+      padding: 100px 10%;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 60px;
+      letter-spacing: 2px;
+    }
+
+    /* === Business === */
+    .business {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .business-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 40px;
+      width: 300px;
+      border-radius: 10px;
+      transition: all 0.3s;
+    }
+    .business-card:hover {
+      border-color: #0074c2;
+      box-shadow: 0 0 15px rgba(0,116,194,0.3);
+      transform: translateY(-5px);
+    }
+    .business-card h3 {
+      color: #0074c2;
+      margin-bottom: 10px;
+    }
+
+    /* === About / Contact === */
+    .about, .contact {
+      text-align: center;
+    }
+    .about p {
+      max-width: 700px;
+      margin: 0 auto 30px;
+      color: #ccc;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 36px;
+      border: 1px solid #0074c2;
+      color: #0074c2;
+      border-radius: 50px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #0074c2;
+      color: #fff;
+    }
+
+    /* === Footer === */
+    footer {
+      text-align: center;
+      padding: 40px;
+      font-size: 0.9rem;
+      color: #888;
+      background: #000;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ▼▼▼ 共通ヘッダー    ▼▼▼ -->
+  <header>
+    <img src="images/ALGROVE_logo1.jpg" alt="ALGROVE ロゴ">
+    <nav>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="services.html">事業内容</a></li>
+        <li><a href="about.html">会社概要</a></li>
+        <li><a href="works.html">実績</a></li>
+        <li><a href="philosophy.html">企業理念</a></li>
+        <li><a href="recruit.html">採用情報</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- ▲▲▲ 共通ヘッダーここまで ▲▲▲ -->
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>電気を、もっと自由に。もっと美しく。</h1>
+      <p>株式会社アルグローブ | ALGROVE</p>
+    </div>
+  </section>
+
+  <!-- Business -->
+  <section id="business">
+    <h2 class="section-title">事業内容</h2>
+    <div class="business">
+      <div class="business-card">
+        <h3>電気設備工事</h3>
+        <p>ビル・工場・住宅など、幅広い現場での電気設備工事を行っています。</p>
+      </div>
+      <div class="business-card">
+        <h3>メンテナンス</h3>
+        <p>既存設備の点検・改修など、安心して使い続けられる環境を整えます。</p>
+      </div>
+      <div class="business-card">
+        <h3>省エネ・再エネ提案</h3>
+        <p>エネルギーの有効活用を目指した、次世代の電気ソリューションを提供します。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2 class="section-title">会社概要</h2>
+    <p>株式会社アルグローブは、確かな技術と柔軟な発想で、地域と未来を照らす電気のプロフェッショナル集団です。</p>
+    <a href="about.html" class="btn">会社情報を見る</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">お問い合わせ</h2>
+    <p>工事のご依頼・ご相談など、お気軽にお問い合わせください。</p>
+    <a href="contact.html" class="btn">お問い合わせフォームへ</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ALGROVE Inc. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
